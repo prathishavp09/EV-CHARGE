@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVCharge - Charging Station Directory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>⚡ EVCharge</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#stations">Stations</a>
+            <a href="#calculator">Cost Calculator</a>
+            <a href="#favourites">Favourites</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Find Your Nearest EV Charging Station</h1>
+        <p>Discover charging stations and make your journey easier.</p>
+        <a href="#stations" class="btn">Explore Stations</a>
+    </section>
+
+    <main>
+        <section id="stations">
+            <h2>Charging Station Directory</h2>
+
+            <div class="filters">
+                <input type="text" id="search"
+                    placeholder="Search station or city...">
+
+                <select id="connectorFilter">
+                    <option value="all">All Connectors</option>
+                    <option value="Type 2">Type 2</option>
+                    <option value="CCS2">CCS2</option>
+                    <option value="CHAdeMO">CHAdeMO</option>
+                </select>
+
+                <select id="speedFilter">
+                    <option value="all">All Speeds</option>
+                    <option value="AC">AC Charging</option>
+                    <option value="DC">DC Fast Charging</option>
+                </select>
+            </div>
+
+            <div id="stationList" class="station-container"></div>
+        </section>
+
+        <section id="calculator">
+            <h2>Charging Cost Calculator</h2>
+
+            <div class="calculator">
+                <label>Energy required (kWh)</label>
+                <input type="number" id="units" min="0" placeholder="Enter units">
+
+                <label>Cost per kWh (₹)</label>
+                <input type="number" id="rate" min="0" placeholder="Enter rate">
+
+                <button onclick="calculateCost()">Calculate Cost</button>
+
+                <h3 id="result">Estimated Cost: ₹0.00</h3>
+            </div>
+        </section>
+
+        <section id="favourites">
+            <h2>My Favourite Stations ❤️</h2>
+            <div id="favouriteList" class="station-container"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 EVCharge | Affordable and Clean Energy</p>
+        <p>Supporting Sustainable Transportation – SDG 7</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

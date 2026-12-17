@@ -1,0 +1,207 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8f6;
+    color: #24332b;
+}
+
+header {
+    background: #123d2b;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    color: #65e6a0;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #65e6a0;
+}
+
+.hero {
+    background: linear-gradient(120deg, #123d2b, #23764c);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #65e6a0;
+    color: #123d2b;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section {
+    padding: 45px 0;
+}
+
+section h2 {
+    margin-bottom: 25px;
+    color: #17603b;
+}
+
+.filters {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #ccd8d0;
+    border-radius: 6px;
+    font-size: 15px;
+    background: white;
+}
+
+.filters input {
+    flex: 2;
+    min-width: 180px;
+}
+
+.filters select {
+    flex: 1;
+    min-width: 150px;
+}
+
+.station-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.station-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    border: 1px solid #e3ece6;
+}
+
+.station-card h3 {
+    color: #17603b;
+    margin-bottom: 12px;
+}
+
+.station-card p {
+    margin: 9px 0;
+    color: #52635a;
+}
+
+.station-card button,
+.calculator button {
+    background: #17603b;
+    color: white;
+    border: none;
+    padding: 11px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.station-card button:hover,
+.calculator button:hover {
+    background: #23965a;
+}
+
+.station-card a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #17603b;
+}
+
+.calculator {
+    background: white;
+    max-width: 450px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.calculator label {
+    display: block;
+    margin: 15px 0 7px;
+}
+
+.calculator input {
+    width: 100%;
+}
+
+.calculator button {
+    width: 100%;
+}
+
+.calculator h3 {
+    margin-top: 20px;
+    color: #17603b;
+}
+
+.empty-message {
+    color: #777;
+    padding: 15px;
+}
+
+footer {
+    background: #123d2b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
